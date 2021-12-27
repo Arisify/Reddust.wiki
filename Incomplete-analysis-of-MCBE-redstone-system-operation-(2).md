@@ -156,3 +156,20 @@ https://i0.hdslb.com/bfs/article/16179498325cdf9a1f51ab3a39292145e1b11431.png"><
    <img src="
 https://i0.hdslb.com/bfs/article/b6a5c6adf1aeb74260ecba9c59507dff1228d7a8.png"><p align="center"><sub>Directed graph</sub></p></img>
 </p>
+
+The signal source of the torch in the left picture is itself, the signal source of torch 1 in the right picture is itself, and torch 2, and 2 are the same as 1. Then the question is, why does the left side burn but the right side does not Burn it?
+
+Mojang made a special judgment for the circuit described below:
+- The signal source of the torch has one or more signal sources
+- The original that provides the greatest signal to the torch is itself
+
+The torch Mojang Such signal is called herein a temporary **half pulse** represents **halfPulse()**
+
+In Figure 1, when torch 1 has only one source, it must be itself that provides the signal. Therefore, the torch is judged as a half pulse. The same is true when 1rt is calculated again. It will always be Determined as a **half-pulse circuit**. Figure 2 is different. **The source of the source that provides the largest signal** to **torch 1 is alternately 1 and 2** (the two torches are actually measured to turn on and off alternately, and other metaphysical situations have not been encountered ) 2 is the same, so this circuit The torch will be judged to generate a half pulse every 1rt (redstone tick)
+
+Half pulse brings many characteristics:
+
+If the torch is half-pulse, it will **increase its burning value by +1, and when it is increased to 16, the clock will go out and no longer respond to external signals**. This is the well-known phenomenon of torch burning.
+
+If it is not a half pulse, clear the burn value to zero. Therefore, the burning value of the torch in Figure 2 has been jumping between 0 and 1, and the torch will not burn.
+> Fun fact: If Mojang changes <= to <when ​​looking for the source of the largest source in the code, then the torch circuit will no longer exist, which shows that this is the **intention** of MJ
