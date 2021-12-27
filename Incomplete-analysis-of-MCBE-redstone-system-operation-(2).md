@@ -113,7 +113,7 @@ https://i0.hdslb.com/bfs/article/4296a8f840c9da8448e06b002777ee1590f02edf.png">
 
 > Note:
 > 1. There are two different events in 4, MB becomes a Redstone block and is completed in stage 14, and the calculation of the Redstone line is completed at 22, so here can be completed with 1gt for these two events
-> 2. The above picture also shows that the piston's half-extended state must be carved in redstone. The same is true for some other phenomena. This picture **does not appear to be shifted by 1gt to the left or right**.
+> 2. The above picture also shows that the piston's half-extended state must be carved in Redstone. The same is true for some other phenomena. This picture **does not appear to be shifted by 1gt to the left or right**.
 
 The above figure has clearly illustrated the delay of each original.
 # Capacitor zero delay
@@ -124,3 +124,21 @@ This phenomenon has already been discussed in the previous column and will not b
 The torch is not a simple torch, but a capacitor with many parameters and special judgments.
 # Torch regular update
 The calculation method of the new value of the torch is a bit different, so **its signal source is always the block to which it is attached**. If it is not **attached to a Redstone block**, it is not its direct signal source that participates in the calculation, but it. The signal source of the signal source, that is, the source of the square to which it is attached, is reasonable, such as the following **circuit:max(signal- distance)**
+
+<p align="center">
+   <img alt="Example torch circuit" align="center" src="
+https://i0.hdslb.com/bfs/article/b47846618186b3c5bada939837ed40beea61b9fa.png">
+   <p align="center"><sub>Example torch circuit</sub></p>
+</p>
+
+Here the only signal source of the torch is wool, and the only signal source of wool is the repeater, so the torch calculation signal is calculated by using the repeater as the signal. When it detects the source of the source, it provides the maximum value of the signal When it is greater than 0, it reverses itself and resets its burn value (the burn value is a parameter inside the torch, and the default is 0).
+
+<p align="center">
+   <img alt="The directed graph corresponding to the torch circuit" align="center" src="
+https://i0.hdslb.com/bfs/article/4511558a639044f25341c5c5d2a51c72680c7293.png">
+   <p align="center"><sub>The directed graph corresponding to the torch circuit</sub></p>
+</p>
+
+To be honest, this is reasonable, but the key is here.
+# Torch Special Sentence
+**Since the torch is a capacitor, is it possible that the source of the torch is itself?** The answer is completely possible, so please come out the famous **torch** circuit and comparison circuit:
