@@ -106,7 +106,7 @@ The screenshot of the single-step operation will not be put, it takes up too muc
 > Note: The blue one is red stone carving, the white one is ordinary carving
 
 <p align="center">
-   <img alt="Example circuit" align="center" src="
+   <img alt="Micro timing analysis" align="center" src="
 https://i0.hdslb.com/bfs/article/4296a8f840c9da8448e06b002777ee1590f02edf.png">
-   <p align="center"><sub>Example circuit</sub></p>
+   <p align="center"><sub>Micro timing analysis</sub></p>
 </p>
