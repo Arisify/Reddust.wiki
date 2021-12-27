@@ -143,13 +143,10 @@ To be honest, this is reasonable, but the key is here.
 # Torch Special Sentence
 **Since the torch is a capacitor, is it possible that the source of the torch is itself?** The answer is completely possible, so please come out the famous **torch** circuit and comparison circuit:
 <p align="center">
-   <img align="center" src="
-https://i0.hdslb.com/bfs/article/52ca796eee8bfb31e495c0fd26e6c33b6207fb45.png">
-   <p align="center"><sub>Circuit that "burns torches"</sub></p>
-   <img align="center" src="
-https://i0.hdslb.com/bfs/article/16179498325cdf9a1f51ab3a39292145e1b11431.png">
-   <p align="center"><sub>Circuits that will not "burn" torches</sub></p>
-   <img align="center" src="
-https://i0.hdslb.com/bfs/article/b6a5c6adf1aeb74260ecba9c59507dff1228d7a8.png">
-   <p align="center"><sub>Directed graph</sub></p>
+   <img src="
+https://i0.hdslb.com/bfs/article/52ca796eee8bfb31e495c0fd26e6c33b6207fb45.png"><p align="center"><sub>Circuit that "burns torches"</sub></p></img>
+   <img src="
+https://i0.hdslb.com/bfs/article/16179498325cdf9a1f51ab3a39292145e1b11431.png"><p align="center"><sub>Circuits that will not "burn" torches</sub></p></img>
+   <img src="
+https://i0.hdslb.com/bfs/article/b6a5c6adf1aeb74260ecba9c59507dff1228d7a8.png"><p align="center"><sub>Directed graph</sub></p></img>
 </p>
