@@ -37,3 +37,5 @@ The **only** function of the Redstone line is reflected here. When you place the
 https://i0.hdslb.com/bfs/article/627b9a8eead711ef6c20619d84d528f18e3b0a14.png">
    <p align="center"><sub>Strong and weak powering</sub></p>
 </p>
+
+As to how the search is not the point here, people do not really look at the signal source circuit it, would not it does it (But if you really want to visualize it. It's possible with my plugin and after enabling the plugin, you can right-click the original Redstone with a wooden stick and you can see some things that you can't normally observe, including signal source, signal strength, etc...) [This is not about Reddust]
