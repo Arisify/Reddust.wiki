@@ -31,3 +31,9 @@ Then the circuit is very clear, the piston has two signal sources: Redstone bloc
 > A digression, the Redstone system in MCBE is a directed weighted graph, stored in adjacency tables
 
 # Redstone circuit relationship construction
+
+<p align="center">
+   <img alt="Strong and weak powering" align="center" src="
+https://i0.hdslb.com/bfs/article/627b9a8eead711ef6c20619d84d528f18e3b0a14.png">
+Strong and weak powering
+</p>
