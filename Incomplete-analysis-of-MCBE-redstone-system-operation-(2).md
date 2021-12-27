@@ -145,11 +145,6 @@ To be honest, this is reasonable, but the key is here.
 <p align="center">
    <img align="center" src="
 https://i0.hdslb.com/bfs/article/52ca796eee8bfb31e495c0fd26e6c33b6207fb45.png">
-   <p align="center"><sub>The directed graph corresponding to the torch circuit</sub></p>
-</p>
-<p align="center">
-   <img align="center" src="
-https://i0.hdslb.com/bfs/article/4511558a639044f25341c5c5d2a51c72680c7293.png">
    <p align="center"><sub>Circuit that "burns torches"</sub></p>
    <img align="center" src="
 https://i0.hdslb.com/bfs/article/16179498325cdf9a1f51ab3a39292145e1b11431.png">
