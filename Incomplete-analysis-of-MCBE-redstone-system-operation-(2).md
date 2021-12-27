@@ -3,7 +3,7 @@
 </p>
 
 # Redstone circuit and directed graph
-<img alt="Directed graph" width="300" height="300" align="left" src="https://i0.hdslb.com/bfs/article/605540a6b220d5a53ca56a1f542a1da00d212aca.png">
+<img alt="Directed graph" width="301" height="301" align="left" src="https://i0.hdslb.com/bfs/article/605540a6b220d5a53ca56a1f542a1da00d212aca.png">
 
 
 In principle, **the signal calculation and update of a stable Redstone system that does not increase or decrease the original has nothing to do with the Redstone line**. In order to figure out what the Redstone circuit looks like and to facilitate subsequent analysis, the concept of a directed graph must be introduced first.
