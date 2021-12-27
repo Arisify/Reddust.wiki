@@ -71,3 +71,9 @@ Then talk about a few incidents related to Redstone:
 - 14 is when **the block entity** is updated (or called in response to the Redstone signal), that is when **the piston, hopper, dropper, dispenser, funnel, and moving block entity (MovingBlock or Tile)** are updated.
 
 - 15 This is a **non-physical block signal in response to Redstone place, including rendering lines and Redstone Redstone lights, gate, trap-door switch animation**, etc...
+
+- 17 is the place to detect the player's behavior (here to be determined), that is, the detection of the player's interaction with the world is here. For example, if you pull the lever, the signal of the lever will be set to 15.
+
+- 22-24 are the three phases of the Redstone system signal update. This phase is executed only for each redstone carving. The previous column is about this, and I will talk about it in more detail below.
+
+# Redstone signal calculation
