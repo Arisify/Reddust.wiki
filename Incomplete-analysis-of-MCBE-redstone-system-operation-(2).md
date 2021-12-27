@@ -39,3 +39,9 @@ https://i0.hdslb.com/bfs/article/627b9a8eead711ef6c20619d84d528f18e3b0a14.png">
 </p>
 
 As to how the search is not the point here, people do not really look at the signal source circuit it, would not it does it (But if you really want to visualize it. It's possible with my plugin and after enabling the plugin, you can right-click the original Redstone with a wooden stick and you can see some things that you can't normally observe, including signal source, signal strength, etc...) [This is not about Reddust]
+
+# Talk about  producers and consumers, again...
+After the above explanation, it is not difficult to find out that:
+- Some **nodes only have arrows pointing to themselves**. In the performance game, they can only receive signals, such as pistons, transmitters, and so on. This has another name inside some called **consumers** (the Redstone line can also be called consumers to a certain extent).
+- Some **nodes only have arrows pointing to other nodes**, which can only output signals in the game, such as Redstone blocks, levers, etc..., such originals are called **producers**.
+- Some **originals have arrows pointing to themselves and arrows pointing to other nodes**, which can be used to input and output signals in the game, such as Redstone torches and comparators, which are called **capacitors**.
