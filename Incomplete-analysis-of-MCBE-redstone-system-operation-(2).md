@@ -122,3 +122,5 @@ This phenomenon has already been discussed in the previous column and will not b
 > Torches are the root of all evil
 
 The torch is not a simple torch, but a capacitor with many parameters and special judgments.
+# Torch regular update
+The calculation method of the new value of the torch is a bit different, so **its signal source is always the block to which it is attached**. If it is not **attached to a Redstone block**, it is not its direct signal source that participates in the calculation, but it. The signal source of the signal source, that is, the source of the square to which it is attached, is reasonable, such as the following **circuit:max(signal- distance)**
