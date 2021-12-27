@@ -24,7 +24,7 @@ Look at the circuit as shown in the example:
 
 It can be converted into such a directed graph:
 <p align="center">
-   <img alt="Example circuit" align="center" src="https://i0.hdslb.com/bfs/article/e107266bb4a6bcc8f47f38bb2ec8ada9864615c8.png">
+   <img alt="Example circuit" align="center" src="https://raw.githubusercontent.com/NTT1906/NTT1906/master/20211227_133305.png">
 </p>
 
 Then the circuit is very clear, the piston has two signal sources: Redstone block and pulls rod, and the distance is 2. The Redstone lamp does not have any signal source, so its signal is 0. This pile of Redstone wires has the same signal source, that is, the rod and the Redstone block. The Redstone line is useless in the directed graph, so I won’t draw it below.
