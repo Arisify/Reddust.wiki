@@ -52,3 +52,5 @@ To sum it up, the entire Redstone circuit is such a weighted directed graph: the
    <img alt="Abstract representation of Redstone circuit" align="center" src="https://raw.githubusercontent.com/NTT1906/NTT1906/master/image.translated.jpg">
    <p align="center"><sub>Abstract representation of Redstone circuit</sub></p>
 </p>
+
+# Game running process in one single game tick
