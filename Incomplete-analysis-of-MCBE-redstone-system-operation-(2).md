@@ -96,5 +96,11 @@ This sequence also led to the creation of a zero-delay capacitor.
 This is mainly to clarify the player interaction and the startup delay of each consumer
 
 First, go to the circuit:
+<p align="center">
+   <img alt="Example circuit" align="center" src="
+https://i0.hdslb.com/bfs/article/d5629888c7665d7ff60c041e2fa5e124ffdfbeba.png">
+   <p align="center"><sub>Example circuit</sub></p>
+</p>
+
 
 
