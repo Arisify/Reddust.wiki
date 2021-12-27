@@ -35,5 +35,5 @@ The **only** function of the Redstone line is reflected here. When you place the
 <p align="center">
    <img alt="Strong and weak powering" align="center" src="
 https://i0.hdslb.com/bfs/article/627b9a8eead711ef6c20619d84d528f18e3b0a14.png">
-   <p align="bottom">Strong and weak powering</p>
+   <p align="center"><sub>Strong and weak powering</sub></p>
 </p>
