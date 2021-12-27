@@ -45,3 +45,6 @@ After the above explanation, it is not difficult to find out that:
 - Some **nodes only have arrows pointing to themselves**. In the performance game, they can only receive signals, such as pistons, transmitters, and so on. This has another name inside some called **consumers** (the Redstone line can also be called consumers to a certain extent).
 - Some **nodes only have arrows pointing to other nodes**, which can only output signals in the game, such as Redstone blocks, levers, etc..., such originals are called **producers**.
 - Some **originals have arrows pointing to themselves and arrows pointing to other nodes**, which can be used to input and output signals in the game, such as Redstone torches and comparators, which are called **capacitors**.
+
+To sum it up, the entire Redstone circuit is such a weighted directed graph: the Redstone signal flows between nodes along a directed edge, and the value on the edge represents the energy loss of this flow; some nodes are responsible In the production of Redstone signals, some nodes are responsible for enhancement, transmission, delay, turnover, and storage of Redstone signals, and some originals are only responsible for responding to Redstone signals. It smells like a computer system (fog).
+
