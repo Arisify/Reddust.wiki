@@ -20,6 +20,6 @@ Specifically for the Redstone circuit, we use nodes to represent the original Re
 > Note that the directed edges are only logical connections and have nothing to do with the Redstone line.
 
 Look at the circuit as shown in the example:
-<p align="right"><br><br><br><br><br><br><sub>Example circuit</sub></br></br></br></br></br></br></p>
+<p align="right"><br><br><br><sub>Example circuit</sub></br></br></br></p>
 It can be converted into such a directed graph:
-<p align="right"><br><br><br><br><br><br><br><br><br><sub>Directed graph</sub></br></br></br></br></br></br></br></br></br></p>
+<p align="right"><br><br><br><br><sub>Directed graph</sub></br></br></br></br></p>
