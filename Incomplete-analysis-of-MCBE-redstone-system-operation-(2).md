@@ -193,5 +193,6 @@ The **only** half-pulse circuit **that** can be found at present is the one ment
 
 Looking at the behavior of the torch, I have to wonder whether Mojang has eaten too much or made another move. But what is certain is that the **above analysis is not the full picture of the torch**, because after various tests, the execution timing of the other part of the code is not found, and it is impossible to analyze, so the above features are sufficient in most cases
 
-To be continued.
-by [hhhxiao](https://www.bilibili.com/read/cv7876046?spm_id_from=333.999.0.0)
+To be continued in [3](https://github.com/NTT1906/Reddust/wiki/Incomplete-analysis-of-MCBE-redstone-system-operation-(3)).
+
+source by [hhhxiao](https://www.bilibili.com/read/cv7876046?spm_id_from=333.999.0.0)
