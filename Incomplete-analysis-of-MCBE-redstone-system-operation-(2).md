@@ -27,11 +27,11 @@ It can be converted into such a directed graph:
    <img alt="Example circuit" align="center" src="https://raw.githubusercontent.com/NTT1906/NTT1906/master/20211227_133305.png">
 </p>
 
-Then the circuit is very clear, the piston has two signal sources: Redstone block and pulls rod, and the distance is 2. The Redstone lamp does not have any signal source, so its signal is 0. This pile of Redstone wires has the same signal source, that is, the rod and the Redstone block. The Redstone line is useless in the directed graph, so I won’t draw it below.
+Then the circuit is very clear, the piston has two signal sources: Redstone block and pulls rod, and the distance is 2. The Redstone lamp does not have any signal source, so its signal is 0. This pile of Redstone wires has the same signal source, that is, the rod and the Redstone block. **The Redstone line is useless in the directed graph, so I won’t draw it below**.
 > A digression, the Redstone system in MCBE is a directed weighted graph, stored in adjacency tables
 
 # Redstone circuit relationship construction
-
+The **only** function of the Redstone line is reflected here. When you place the original Redstone, the game will search for the circuit and add a signal source to the original. To reflect in the directed graph is to draw a circle in the graph, and then add and Arrows related to this circle. The charging characteristics, connection characteristics, or activation characteristics that are often heard are reflected in this process. For example, in the following example, the left side is weak charging, and the right side is strong charging. The difference in the game is whether the Redstone powder in front of the wool can search for the signal source behind the wool (there is no on the left, and the repeater can be searched on the right) The problem
 <p align="center">
    <img alt="Strong and weak powering" align="center" src="
 https://i0.hdslb.com/bfs/article/627b9a8eead711ef6c20619d84d528f18e3b0a14.png">
