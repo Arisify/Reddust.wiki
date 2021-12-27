@@ -54,3 +54,4 @@ To sum it up, the entire Redstone circuit is such a weighted directed graph: the
 </p>
 
 # Game running process in one single game tick
+The following figure is the update sequence table in every MCBE game tick, since now: gt will be stand for game tick
