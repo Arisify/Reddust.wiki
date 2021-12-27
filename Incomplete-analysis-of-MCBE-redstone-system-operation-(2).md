@@ -13,7 +13,7 @@ A directed graph is to connect some nodes with arrows. These arrows can be bidir
 
 Specifically for the Redstone circuit, we use nodes to represent the original Redstone, such as Redstone blocks, comparators, pistons, etc... and use node A to point to B to indicate that A is a signal source of B (see box 1 for what is a signal source). of course, we can define a directed edge that represents the distance between the signal source a and B numbers on the original Red Rock (figure above is 8) .A->Bdistance.
 
-<img alt="Example circuit" width="720" height="300" align="right" src="https://i0.hdslb.com/bfs/article/0561bac782b7dbed863ee19448c0f6ff137bfb37.png">
+<img alt="Example circuit" width="640" height="270" align="right" src="https://i0.hdslb.com/bfs/article/0561bac782b7dbed863ee19448c0f6ff137bfb37.png">
 
 > Note that the directed edges are only logical connections and have nothing to do with the Redstone line.
 
