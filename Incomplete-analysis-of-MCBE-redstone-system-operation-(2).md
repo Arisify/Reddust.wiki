@@ -173,3 +173,25 @@ If the torch is half-pulse, it will **increase its burning value by +1, and when
 
 If it is not a half pulse, clear the burn value to zero. Therefore, the burning value of the torch in Figure 2 has been jumping between 0 and 1, and the torch will not burn.
 > Fun fact: If Mojang changes <= to <when ​​looking for the source of the largest source in the code, then the torch circuit will no longer exist, which shows that this is the **intention** of MJ
+
+# Consumer response to half impulse
+Do you think the torch is over? In fact, it is not. This half pulse is not useless. In the game, mojang gave the following five redstone originals a special half pulse treatment:
+
+- Door and Trap door
+- Dropper ?
+- Dispenser
+- Skull ????????
+
+If you don't make a special judgment, according to the original logic, **half pulse is useless at all. It can make all original ghosts like ordinary 2rt pulses**, but Mojang has made another special judgment:
+
+**If the consumers who receive the half pulse are not the above five, they will force their signal source signal to be constant 15** to achieve the purpose of constant activation, but the Redstone line does not have this special judgment, so you can see the Redstone normally The line flickers, but you can’t see the light flickering and the piston pushing and pulling, as shown in the circuit below, the upper parts are not especially judged, the signal is forcibly set to 15-distance, and the root does not consider the strength of the signal source, so Often activated, but the following four especially judged originals are normal.
+<p align="center"><img src="https://i0.hdslb.com/bfs/article/182b20cd90811c8b6a2f787e53e0447b84eabb7f.png"></p>
+
+> **The observer’s face-to-face is not half-pulse**. The constant light is the characteristic of the light. There are still 0-x signals in the light alternately.
+
+The **only** half-pulse circuit **that** can be found at present is the one mentioned above. If you don't use this circuit, this article will no longer exist.
+
+Looking at the behavior of the torch, I have to wonder whether Mojang has eaten too much or made another move. But what is certain is that the **above analysis is not the full picture of the torch**, because after various tests, the execution timing of the other part of the code is not found, and it is impossible to analyze, so the above features are sufficient in most cases
+
+To be continued.
+by [hhhxiao](https://www.bilibili.com/read/cv7876046?spm_id_from=333.999.0.0)
