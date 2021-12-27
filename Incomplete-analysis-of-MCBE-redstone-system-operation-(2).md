@@ -29,3 +29,5 @@ It can be converted into such a directed graph:
 
 Then the circuit is very clear, the piston has two signal sources: Redstone block and pulls rod, and the distance is 2. The Redstone lamp does not have any signal source, so its signal is 0. This pile of Redstone wires has the same signal source, that is, the rod and the Redstone block. The Redstone line is useless in the directed graph, so I won’t draw it below.
 > A digression, the Redstone system in MCBE is a directed weighted graph, stored in adjacency tables
+
+# Redstone circuit relationship construction
