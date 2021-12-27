@@ -33,7 +33,7 @@ Then the circuit is very clear, the piston has two signal sources: Redstone bloc
 # Redstone circuit relationship construction
 The **only** function of the Redstone line is reflected here. When you place the original Redstone, the game will search for the circuit and add a signal source to the original. To reflect in the directed graph is to draw a circle in the graph, and then add and Arrows related to this circle. The charging characteristics, connection characteristics, or activation characteristics that are often heard are reflected in this process. For example, in the following example, the left side is weak charging, and the right side is strong charging. The difference in the game is whether the Redstone powder in front of the wool can search for the signal source behind the wool (there is no on the left, and the repeater can be searched on the right) The problem
 <p align="center">
-   <img alt="Strong and weak powering" align="center" src="
+   <img align="center" src="
 https://i0.hdslb.com/bfs/article/627b9a8eead711ef6c20619d84d528f18e3b0a14.png">
    <p align="center"><sub>Strong and weak powering</sub></p>
 </p>
@@ -49,7 +49,7 @@ After the above explanation, it is not difficult to find out that:
 To sum it up, the entire Redstone circuit is such a weighted directed graph: the Redstone signal flows between nodes along a directed edge, and the value on the edge represents the energy loss of this flow; some nodes are responsible In the production of Redstone signals, some nodes are responsible for enhancement, transmission, delay, turnover, and storage of Redstone signals, and some originals are only responsible for responding to Redstone signals. It smells like a computer system (fog).
 
 <p align="center">
-   <img alt="Abstract representation of Redstone circuit" align="center" src="https://raw.githubusercontent.com/NTT1906/NTT1906/master/image.translated.jpg">
+   <img align="center" src="https://raw.githubusercontent.com/NTT1906/NTT1906/master/image.translated.jpg">
    <p align="center"><sub>Abstract representation of Redstone circuit</sub></p>
 </p>
 
@@ -57,7 +57,7 @@ To sum it up, the entire Redstone circuit is such a weighted directed graph: the
 The following figure is the update sequence table in every MCBE game tick, since now: gt will be standing for game tick
 
 <p align="center">
-   <img alt="Game running process in single gt" align="center" src="https://raw.githubusercontent.com/NTT1906/NTT1906/master/game%20update.png">
+   <img align="center" src="https://raw.githubusercontent.com/NTT1906/NTT1906/master/game%20update.png">
    <a href="https://i0.hdslb.com/bfs/article/d3fd5d1582511c92a7747815f846dec4592b3415.png"><p align="center"><sub>Game running process in single gt</sub></p></a>
 </p>
 
@@ -97,7 +97,7 @@ This is mainly to clarify the player interaction and the startup delay of each c
 
 First, go to the circuit:
 <p align="center">
-   <img alt="Example circuit" align="center" src="
+   <img align="center" src="
 https://i0.hdslb.com/bfs/article/d5629888c7665d7ff60c041e2fa5e124ffdfbeba.png">
    <p align="center"><sub>Example circuit</sub></p>
 </p>
@@ -106,7 +106,7 @@ The screenshot of the single-step operation will not be put, it takes up too muc
 > Note: The blue one is red stone carving, the white one is ordinary carving
 
 <p align="center">
-   <img alt="Micro timing analysis" align="center" src="
+   <img align="center" src="
 https://i0.hdslb.com/bfs/article/4296a8f840c9da8448e06b002777ee1590f02edf.png">
    <p align="center"><sub>Micro timing analysis</sub></p>
 </p>
@@ -126,7 +126,7 @@ The torch is not a simple torch, but a capacitor with many parameters and specia
 The calculation method of the new value of the torch is a bit different, so **its signal source is always the block to which it is attached**. If it is not **attached to a Redstone block**, it is not its direct signal source that participates in the calculation, but it. The signal source of the signal source, that is, the source of the square to which it is attached, is reasonable, such as the following **circuit:max(signal- distance)**
 
 <p align="center">
-   <img alt="Example torch circuit" align="center" src="
+   <img align="center" src="
 https://i0.hdslb.com/bfs/article/b47846618186b3c5bada939837ed40beea61b9fa.png">
    <p align="center"><sub>Example torch circuit</sub></p>
 </p>
@@ -134,7 +134,7 @@ https://i0.hdslb.com/bfs/article/b47846618186b3c5bada939837ed40beea61b9fa.png">
 Here the only signal source of the torch is wool, and the only signal source of wool is the repeater, so the torch calculation signal is calculated by using the repeater as the signal. When it detects the source of the source, it provides the maximum value of the signal When it is greater than 0, it reverses itself and resets its burn value (the burn value is a parameter inside the torch, and the default is 0).
 
 <p align="center">
-   <img alt="The directed graph corresponding to the torch circuit" align="center" src="
+   <img align="center" src="
 https://i0.hdslb.com/bfs/article/4511558a639044f25341c5c5d2a51c72680c7293.png">
    <p align="center"><sub>The directed graph corresponding to the torch circuit</sub></p>
 </p>
@@ -142,3 +142,19 @@ https://i0.hdslb.com/bfs/article/4511558a639044f25341c5c5d2a51c72680c7293.png">
 To be honest, this is reasonable, but the key is here.
 # Torch Special Sentence
 **Since the torch is a capacitor, is it possible that the source of the torch is itself?** The answer is completely possible, so please come out the famous **torch** circuit and comparison circuit:
+<p align="center">
+   <img align="center" src="
+https://i0.hdslb.com/bfs/article/52ca796eee8bfb31e495c0fd26e6c33b6207fb45.png">
+   <p align="center"><sub>The directed graph corresponding to the torch circuit</sub></p>
+</p>
+<p align="center">
+   <img align="center" src="
+https://i0.hdslb.com/bfs/article/4511558a639044f25341c5c5d2a51c72680c7293.png">
+   <p align="center"><sub>Circuit that "burns torches"</sub></p>
+   <img align="center" src="
+https://i0.hdslb.com/bfs/article/16179498325cdf9a1f51ab3a39292145e1b11431.png">
+   <p align="center"><sub>Circuits that will not "burn" torches</sub></p>
+   <img align="center" src="
+https://i0.hdslb.com/bfs/article/b6a5c6adf1aeb74260ecba9c59507dff1228d7a8.png">
+   <p align="center"><sub>Directed graph</sub></p>
+</p>
