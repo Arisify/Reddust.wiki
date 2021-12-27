@@ -9,7 +9,8 @@ In principle, **the signal calculation and update of a stable Redstone system th
 
 A directed graph is to connect some nodes with arrows. These arrows can be bidirectional or unidirectional. The following figure is a simple directed graph. The circles in the figure are called **nodes**, and the arrows indicate **directed edges**.
 
-<br><br><br><br><sub>Directed graph</sub>
+<br><br><br><br><sub>Directed graph</sub></br></br></br></br>
+
 
 Specifically for the Redstone circuit, we use nodes to represent the original Redstone, such as Redstone blocks, comparators, pistons, etc... and use node A to point to B to indicate that A is a signal source of B (see box 1 for what is a signal source). of course, we can define a directed edge that represents the distance between the signal source a and B numbers on the original Red Rock (figure above is 8) .A->Bdistance.
 
