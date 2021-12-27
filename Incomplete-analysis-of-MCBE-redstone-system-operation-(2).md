@@ -79,3 +79,7 @@ Then talk about a few incidents related to Redstone:
 # Redstone signal calculation
 After understanding the composition of the Redstone circuit before, you can guess why Mojang designed such a calculation method:
 > Producers and consumers have only inputs or only outputs, so they can be calculated and set directly, but the capacitors are different (to put it aside, the Redstone circuit is more like a state machine in a sense) because of each capacitor. There is no fixed order for the signal calculation. If you directly calculate and set the value, the state of some capacitors will be calculated based on the value of the previous 1gt, and some capacitors may be calculated based on the updated capacitor. It's messed up.
+
+So Mojang divides the signal update of the entire circuit into two steps, each original has 1-2 (in fact, Mojang also has a lock check step, which is specially designed for repeaters, not in the general):
+- The first one is to calculate and set the signal **evaluate()**
+- The second is to calculate a new signal and temporarily store it **cacheValues()**
