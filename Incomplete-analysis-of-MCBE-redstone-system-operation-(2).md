@@ -62,7 +62,8 @@ The following figure is the update sequence table in every MCBE game tick, since
 </p>
 
 The following points are mainly emphasized here:
-- It is +1 until 8 game ticks. When analyzing redstone, you can use 9 as the starting point of 1gt and 24 as the end point, because 1-8 does not affect the redstone operation.
+- It is +1 until 8 game ticks. When analyzing Redstone, you can use 9 as the starting point of 1gt and 24 as the endpoint, because 1-8 does not affect the Redstone operation.
 Then talk about a few incidents related to Redstone:
 - 12 Here is the execution of the plan. For details, see my previous column. Here are the places and **buttons** for **the observer** to update the signal, and **the pressure plate to update the internal timer**. This means that if you let the block appear to be updated Delay will cause the signal duration of the button to increase.
--14 is when the block entity is updated (or called in response to the Redstone signal), that is when the piston, hopper, dropper, dispenser, funnel, and moving block entity (MovingBlock or Tile) are updated
+- 14 is when **the block entity** is updated (or called in response to the Redstone signal), that is when **the piston, hopper, dropper, dispenser, funnel, and moving block entity (MovingBlock or Tile)** are updated.
+- 15 This is a **non-physical block signal in response to Redstone place, including rendering lines and Redstone Redstone lights, gate, trap-door switch animation**, etc...
