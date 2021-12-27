@@ -48,3 +48,7 @@ After the above explanation, it is not difficult to find out that:
 
 To sum it up, the entire Redstone circuit is such a weighted directed graph: the Redstone signal flows between nodes along a directed edge, and the value on the edge represents the energy loss of this flow; some nodes are responsible In the production of Redstone signals, some nodes are responsible for enhancement, transmission, delay, turnover, and storage of Redstone signals, and some originals are only responsible for responding to Redstone signals. It smells like a computer system (fog).
 
+<p align="center">
+   <img alt="Abstract representation of Redstone circuit" align="center" src="https://raw.githubusercontent.com/NTT1906/NTT1906/master/image.translated.jpg">
+   <p align="center"><sub>Abstract representation of Redstone circuit</sub></p>
+</p>
