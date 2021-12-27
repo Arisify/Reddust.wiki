@@ -110,3 +110,15 @@ The screenshot of the single-step operation will not be put, it takes up too muc
 https://i0.hdslb.com/bfs/article/4296a8f840c9da8448e06b002777ee1590f02edf.png">
    <p align="center"><sub>Micro timing analysis</sub></p>
 </p>
+
+> Note:
+> 1. There are two different events in 4, MB becomes a Redstone block and is completed in stage 14, and the calculation of the Redstone line is completed at 22, so here can be completed with 1gt for these two events
+> 2. The above picture also shows that the piston's half-extended state must be carved in redstone. The same is true for some other phenomena. This picture **does not appear to be shifted by 1gt to the left or right**.
+
+The above figure has clearly illustrated the delay of each original.
+# Capacitor zero delay
+This phenomenon has already been discussed in the previous column and will not be elaborated on. The specific analysis of various circuit delays is not the focus here. I have the opportunity to elaborate on it in the future.
+# Burning torches, half pulse, and consumer judgment
+> Torches are the root of all evil
+
+The torch is not a simple torch, but a capacitor with many parameters and special judgments.
