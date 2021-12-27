@@ -84,3 +84,17 @@ So Mojang divides the signal update of the entire circuit into two steps, each o
 
 - The first one is to calculate and set the signal **evaluate()**
 - The second is to calculate a new signal and temporarily store it **cacheValues()**
+
+According to the above analysis, it is easy to know that every gt consumer and producer only has the process, and the capacitor has both, and in fact Mojang does this **evaluate()**
+The strict order is this:
+1. Capacitor and Redstone wire cacheValues()
+2. Capacitor and producer (only the setting of the capacitor is not calculated, the previous calculation has been done) evaluate evaluate()
+3. Consumers and Redstone Line cachevalue()
+
+This sequence also led to the creation of a zero-delay capacitor.
+# A signal analysis without capacitors
+This is mainly to clarify the player interaction and the startup delay of each consumer
+
+First, go to the circuit:
+
+
