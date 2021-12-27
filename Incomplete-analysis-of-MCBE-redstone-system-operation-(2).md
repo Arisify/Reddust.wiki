@@ -58,5 +58,5 @@ The following figure is the update sequence table in every MCBE game tick, since
 
 <p align="center">
    <img alt="Game running process in single gt" align="center" src="https://raw.githubusercontent.com/NTT1906/NTT1906/master/game%20update.png">
-   <p align="center"><sub>Game running process in single gt</sub></p>
+   <a href="https://i0.hdslb.com/bfs/article/d3fd5d1582511c92a7747815f846dec4592b3415.png"><p align="center"><sub>Game running process in single gt</sub></p></a>
 </p>
