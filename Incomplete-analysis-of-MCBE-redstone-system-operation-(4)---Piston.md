@@ -84,9 +84,57 @@ Having said so much theoretical analysis, let's do some timing analysis on the p
 
 ## 4.1 Extend
 The picture below shows the piston's launch process. Now let's make a simple explanation:
+1. Suppose that the piston receives an activation signal on Redstone Carving 1.
 
+2. At the time of Redstone Engraving 2, the piston detects that it has received a redstone signal, and the current installed state is 0, and the new state is calculated as 1, and the state of the update is general, and the attached block becomes MB
+
+3. On the next non-redstone engraving, the piston will not do any checks and actions, the status is still 1, and the MB is still MB, but at this time the client has rendered the piston to a full 1 push state
+
+4. On Redstone Carving 3, the piston checked again and found that it had received a redstone signal and its status was 1, so it calculated the new status as 2 and changed the MB back to a block.
+<p align="center"><img src="https://i0.hdslb.com/bfs/article/watermark/e83b9ac58c2147981193583229946c1006dbac50.png"></p>
+
+This is a complete piston push process. Please note that this picture does not shift to the left or right by 1gt, because the **actual state change must occur in the Redstone Carving**. At this point, how would you define the launch time of the Pistons?
+- How long does it take to go from state 0 to state 2?
+- How long does state 1 last?
+- How long does MB survive?
+
+Everything makes sense. Therefore, the extending time of the piston will not be defined here. The same is true for cd, as long as your definition can describe this fact, you can define it anyway or take your time to [Timings docs](https://docs.google.com/document/d/1vUvBWUIS_2iL5SK3T3lhHBZZlrWIxHNRyAt1Cf92LA8/edit)
 ## 4.2 Retract
-The process of retracting is completely opposite to that of pushing out. The schematic diagram is shown below, so I won’t repeat it here.
+The process of retracting is completely opposite to that of pushing out. The schematic diagram is shown below, so I won’t repeat it here.<p align="center"><img src="https://i0.hdslb.com/bfs/article/watermark/efa18ac9cc216c98a5634e9c0e94d755bac72e11.png"></p>
 
 ## 4.3 Does a piston that retracts halfway out even exist?
 The answer is not there. Because the piston in state 1 or state 3 will ignore the Redstone signal and become state 2 and 0 in the next Redstone engraving. If it is not designed like this, the piston of BE will appear instantaneous push and instantaneous animation (but the state change is still continuous), it is not easy to manage the conversion between Moving Block (MB) and Block.
+
+# The lifespan of Moving Block
+The state of a block that has not been restored after being pushed is also a block. In the Java Edition, the id of the block is 36 but in the BE version,  the block id is 250 and its name is Moving Block, and the following and above are abbreviated as MB.
+> Mojang specially reserved the position with id 36 when adding the block in the early version, but this position was not allocated to the MB in the end but was occupied by the element block 0 in the educational version.
+
+There is nothing important about the conversion between the block and the MB, here is a brief mention.
+## 5.1 Convert block to MB
+1. This behavior is triggered when the piston turns from state 0 to state 1 and from state 2 to state 3.
+Check all the blocks attached to it that cannot be pushed (if wheat, etc.), first generate drops with a range of 1, which will not produce any fortune effects, and then remove the block;
+
+2. For a block that can be pushed, first generate an MB in a new location, and then remove the block. The original block information will be stored inside the MB
+> There are some special treatments for flowing water, big boxes and other special blocks, so I won’t repeat them here.
+
+## 5.2 MB to block
+This behavior is triggered when the piston turns from state 1 to state 2 and from state 3 to state 0.
+Generate a block at the new location, replacing the original MB
+## 5.3 The order of movement of multiple blocks
+If the movement order of the blocks to which the piston is attached is not implemented, various pulls and data loss will occur. The piston maintains a list of blocks that need to be moved and sorts the blocks according to specific rules. The sorting needs to be based on a strict binary comparison rule, which is as follows:
+
+For the attached squares A and B, first, calculate the position vector AB from A to B and then include the pushing direction P of the given piston. If the dot product (quantity product) of AB and P is greater than 0, that is, the two-phase vectors If the included angle is acute, then B will move before A, otherwise A will move first. Here is a simple schematic diagram: (This need to be retranslated due to google translate being dumb at translating logic)
+<p align="center"><img src="https://i0.hdslb.com/bfs/article/watermark/980fb3007df3395ec794eaa31977c01a5481c12a.png"></p>
+
+# 6. Brief summary
+BE's pistons are simple, clear and clear in every respect. In a word, every redstone carving updates its own state according to the redstone signal and processes the interaction with the world. Its own finite state machine is also surprisingly simple and easy to understand. The so-called launch time and withdrawal time have different results under different definitions. In the non-redstone carvings, the BE piston will not be updated or changed, except for animation, which is why the player feels that the BE piston extends and retracts very slowly.
+
+In addition, under the blessing of random block update order and random block entity update order, there is no obvious priority among BE pistons. Under random conditions, all beings are equal.
+# 7. Case analysis
+<i>slightly</i>
+
+# 8. Credits
+- origin0110
+- _hhhxiao
+- Other players in the group
+Source: [MCBE红石系统运行不完全分析(4)——活塞](https://www.bilibili.com/read/cv13617717?spm_id_from=333.999.0.0)
