@@ -105,7 +105,7 @@ The process of retracting is completely opposite to that of pushing out. The sch
 ## 4.3 Does a piston that retracts halfway out even exist?
 The answer is not there. Because the piston in state 1 or state 3 will ignore the Redstone signal and become state 2 and 0 in the next Redstone engraving. If it is not designed like this, the piston of BE will appear instantaneous push and instantaneous animation (but the state change is still continuous), it is not easy to manage the conversion between Moving Block (MB) and Block.
 
-# The lifespan of Moving Block
+# 5. The lifespan of Moving Block
 The state of a block that has not been restored after being pushed is also a block. In the Java Edition, the id of the block is 36 but in the BE version,  the block id is 250 and its name is Moving Block, and the following and above are abbreviated as MB.
 > Mojang specially reserved the position with id 36 when adding the block in the early version, but this position was not allocated to the MB in the end but was occupied by the element block 0 in the educational version.
 
