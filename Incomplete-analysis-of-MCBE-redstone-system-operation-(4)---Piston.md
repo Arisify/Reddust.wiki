@@ -54,3 +54,39 @@ int main() {
 }
 ```
 Piston consumers are a type of consumer, and its update is explained in detail in the [second part](https://github.com/NTT1906/Reddust/wiki/Incomplete-analysis-of-MCBE-redstone-system-operation-(2)), so I won't repeat it here. The following focuses on the update of the piston block entity.
+
+## 3.2 Piston block entity update
+After omitting irrelevant parts (such as interacting with entities) and making appropriate simplifications, the update process is divided into the following two parts in turn:
+1. Calculate the new state based on the current state and the strength of the Redstone signal
+
+2. Update the interaction state with the world (and the block) according to the new state
+
+
+<b><strong>The following is divided into two subsections to talk about these two steps separately:</strong></b>
+#### 3.2.1 Calculation of the new state
+<i>The status update is mainly based on the following four rules (C represents the current state, N represents the new state, S represents the redstone signal strength, && represents AND):</i>
+<p align="center"><img src="https://i0.hdslb.com/bfs/article/88545779798f7e366f2a8307769b039c57f0c18e.png"></p>
+
+> Note: Some simplifications are made here for the convenience of understanding. The code judged in this part of mojang is too messy and there are no regulations.
+The following figure describes this state cycle very well.
+<p align="center"><img src="https://i0.hdslb.com/bfs/article/3105b1e867009941d8e80ac24ce52f5ebdd6606e.png"></p>
+
+However, please note that this is only the calculation of the new state and setting, no external behavior will be generated, so these changes will not be shown in the game for the time being.
+
+#### 3.2.2 Update the state of interaction with the world
+**This behavior will occur if and only if the current game is carved into redstone and the old and new states are different.**
+The purpose of this step is to process the blocks attached to the piston according to the current different states. The behavior is shown in the following table:<p align="center"><img src="https://i0.hdslb.com/bfs/article/adbf3b71fcb784d3a257bdd0b90df9d2d3f34359.png"></p>
+
+Please see section 5 for details on how to convert between MB and square.
+# 4. Timing analysis
+
+Having said so much theoretical analysis, let's do some timing analysis on the piston's pushing out and retracting.
+
+## 4.1 Extend
+The picture below shows the piston's launch process. Now let's make a simple explanation:
+
+## 4.2 Retract
+The process of retracting is completely opposite to that of pushing out. The schematic diagram is shown below, so I won’t repeat it here.
+
+## 4.3 Does a piston that retracts halfway out even exist?
+The answer is not there. Because the piston in state 1 or state 3 will ignore the Redstone signal and become state 2 and 0 in the next Redstone engraving. If it is not designed like this, the piston of BE will appear instantaneous push and instantaneous animation (but the state change is still continuous), it is not easy to manage the conversion between Moving Block (MB) and Block.
