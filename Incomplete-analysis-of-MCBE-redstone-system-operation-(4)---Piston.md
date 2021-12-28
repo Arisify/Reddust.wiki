@@ -2,9 +2,9 @@
 The piston is an extremely important original in the Redstone circuit system of Minecraft. Its basic function is to push a block (or entity) in a specific direction when activated by a Redstone signal. This column provides a simple summary of the piston features of the Bedrock Edition by gt testing, decompiling code, viewing memory data through special means, and communicating with experienced Redstone players (line).
 
 In this column, you can see answers to the following questions:
-- What is the launch and withdrawal time of the BE piston
+- What is the extend and retract time of the BE piston?
 
-- Why BE's piston is slower
+- Why BE's piston is slower?
 
 - Does CD even exist? (what is CD?)
 
