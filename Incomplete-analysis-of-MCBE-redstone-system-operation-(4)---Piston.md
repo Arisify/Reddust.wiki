@@ -24,6 +24,7 @@ and be sure to know a few things like
 In the eyes of the player, the three stages of the piston are **not extended, half extended, and fully extended** are as follows:
 <p align="center"><img src="https://i0.hdslb.com/bfs/article/18d636b86b066191bfae6514451f1943d4175f8b.png"></img></p>
 The player’s intuitive feeling of the piston is this: the piston that has not received the Redstone signal is in the first state, and the piston that receives the Redstone signal will start from the first state and pass through the second state, and finally stay in the third state. In this state, the square in the direction of the piston arm is pushed out by one square. When it's stopped from being powered, the piston will go through the opposite process. If it is a sticky piston, it will pull the block back to its original position.
+
 ## 2.2 The actual four states
 In the game, the piston has only four states: retracted, partially extended, extended, and partially retracted. In the following, the four numbers 0, 1, 2, and 3 are used to represent these four states. As shown below:
 <p align="center"><img src="https://i0.hdslb.com/bfs/article/774bfbdd41709c027f8cdcc1eeba3a1361a95a23.png"></img></p>
