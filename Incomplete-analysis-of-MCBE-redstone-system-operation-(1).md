@@ -24,9 +24,13 @@ Inside the game, the classification of redstone originals is such a tree structu
 
 _**Don't worry if you don't understand the name, just read the following:**_
 - The producer is the one that sends out signals (such as redstone blocks, levers, etc.), hereinafter referred to as the producer
+
 - Capacitor is the comparator, the repeater, the torch, and the observer
+
 - The transporter is the redstone wire (transmitting the signal)
+
 - Consumer is to receive signals, such as pistons, transmitters, etc..., hereinafter collectively referred to as consumers
+
 - Rails? What are rails?
 
 # Redstone original signal source (Source)
@@ -37,11 +41,14 @@ Here, we must first give a concept called signal source, which, to put it bluntl
 </p>
 
 - The redstone blocks and torches power the comparator, so it has two signal sources, the torch on the right and the redstone wire.
+
 - The energy supplied to the repeater is the comparator, so its source is the middle comparator.
+
 - Similarly, the signal source of the redstone lamp and the redstone wire to the right of the redstone lamp is the repeater.
 
 Notice
 - Redstone wire will not be used as a signal source, because it can only transmit energy and does not generate redstone power.
+
 - The producer itself can provide redstone power, so it has no signal source.
 
 ## Distance
@@ -65,6 +72,43 @@ Look at the picture and talk. The picture below shows the operation of the game.
 ## How the signal is updated
 There are two ways to update the original:
 - First calculate all the signal values ​​according to the current circuit state and update them together later, temporarily called cache update.
-- Update immediately, the calculated value will be updated immediately <>
+
+- Update immediately, the calculated value will be updated immediately
+
 **Capacitors (comparators, repeaters, torches) and redstone wires are caches-updated**, others such as **producers and consumers are updated immediately**
 ## What 1rt did
+There are not many things to do in the game about the 1rt of redstone. There are three things in total (in order):
+- Calculate the signal of the capacitor and the redstone line according to the current circuit state (that is, the circuit of the previous rt), and how to calculate it is the above algorithm (max (signal value - distance)). Note that because these are cached and updated, the calculated new values ​​are actually stored, and the actual signal of the original is not updated.
+
+- Calculate and set the signal of the capacitor and the producer, and only update the actual value of the capacitor at this step (the current value = the new value). There is nothing to say to the producer, it is as many as it is. For example, if you pull the lever on 1gt, the value of the lever will be updated to 15 at this time.
+
+- Update redstone wires and consumer signals. Also for redstone wires (current value = new value), and for consumers the current value is set to max (signal value - distance).
+
+For ease of understanding, here is an example:
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/54394881/153756840-d15796d5-d086-494f-abc1-ca3728555f0d.png"> </img>
+</p>
+
+- After pulling down the lever, the lever's signal changes to 15 immediately (this has nothing to do with the redstone system):
+
+- Then wait until the next redstone tick starts:
+
+- The only signal source of the two redstone wires and the repeater is the pull rod, and then they calculate the new value according to the pull rod. The new value is cached and not updated)
+
+- The next action lever signal is still 15 and nothing happens. At this time, the new value of the repeater is synchronized with the old value, and its signal becomes 15 (although the repeater has a delay, the signal is updated immediately)
+
+- On to the next behavior, the redstone wire synchronizes its old and new values ​​from 0 to 14 and 15; the only source of the green light is 15, and the distance is 1, so its signal goes from 0 to 15-1 = 14 (note this The value has nothing to do with the redstone wire connected to him), the only signal source of the blue light is the repeater, and its distance from the repeater is 0, so the signal update is 15 - 0 = 15
+
+Then this rt is over, wait until the next gt redstone line and both lights are on at the same time (this rendering detail has nothing to do with the redstone system).
+
+? ? ?
+
+You may be wondering why both lights are on at the same time, or you may think that the repeater has a delay and doesn't update the signal immediately. But that's what it is. This phenomenon is **determined by the update order and the signal calculation**.
+
+Let's do a simple exercise and analyze the signal changes of all the originals after pulling the lower lever:
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/54394881/153756926-0b8560d9-eb53-4d4d-9424-1aa9f184bd1d.png"> </img>
+</p>
+To be continued in [2](https://github.com/NTT1906/Reddust/wiki/Incomplete-analysis-of-MCBE-redstone-system-operation-()).
+
+source by [hhhxiao](https://www.bilibili.com/read/cv7581645)
