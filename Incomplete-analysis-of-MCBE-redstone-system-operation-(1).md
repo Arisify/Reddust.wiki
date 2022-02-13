@@ -109,6 +109,7 @@ Let's do a simple exercise and analyze the signal changes of all the originals a
 <p align="center">
    <img src="https://user-images.githubusercontent.com/54394881/153756926-0b8560d9-eb53-4d4d-9424-1aa9f184bd1d.png"> </img>
 </p>
+
 To be continued in [2](https://github.com/NTT1906/Reddust/wiki/Incomplete-analysis-of-MCBE-redstone-system-operation-(2)).
 
 source by [hhhxiao](https://www.bilibili.com/read/cv7581645)
