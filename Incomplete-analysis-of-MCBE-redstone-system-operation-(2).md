@@ -195,4 +195,4 @@ Looking at the behavior of the torch, I have to wonder whether Mojang has eaten 
 
 To be continued in [3](https://github.com/NTT1906/Reddust/wiki/Incomplete-analysis-of-MCBE-redstone-system-operation-(3)).
 
-source by [hhhxiao](https://www.bilibili.com/read/cv7876046?spm_id_from=333.999.0.0)
+source by [hhhxiao](https://www.bilibili.com/read/cv7876046)
