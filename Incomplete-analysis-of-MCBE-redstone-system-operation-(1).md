@@ -37,5 +37,13 @@ Here, we must first give a concept called signal source, which, to put it bluntl
 </p>
 
 - The redstone blocks and torches power the comparator, so it has two signal sources, the torch on the right and the redstone wire.
-- The energy supplied to the repeater is the comparator, so its source is the middle comparator
-- Similarly, the signal source of the redstone lamp and the redstone wire to the right of the redstone lamp is the repeater
+- The energy supplied to the repeater is the comparator, so its source is the middle comparator.
+- Similarly, the signal source of the redstone lamp and the redstone wire to the right of the redstone lamp is the repeater.
+
+Notice
+- Redstone wire will not be used as a signal source, because it can only transmit energy and does not generate redstone power.
+- The producer itself can provide redstone power, so it has no signal source.
+
+## Distance
+Each element in the game maintains all of its own sources and distances from that source. When the redstone original is added or deleted, the original will re-search the entire circuit to find its own signal source, and in the process calculate the distance between itself and the signal source. In the simplest case, this distance is the Manhattan distance minus 1, of course, It will also be adjusted with the various connection details of the original redstone. These are not the main points, so I will describe them too much (and I have not read them carefully). For example, if we knock out the redstone block in the lower right corner, then the repeater has only one signal source - the torch.
+# Redstone Signal Strength Calculation
