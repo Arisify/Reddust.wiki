@@ -12,3 +12,9 @@ Authors: hhhxiao and her/his friends.
 
 Here is a statistical document on the pulse and delay times of the redstone components
 Authors: Jess-`#6738 (Discord)
+
+# Hopper timings and lag:
+<p align="center">
+   <img align="center" src="https://user-images.githubusercontent.com/54394881/153757969-07301e4b-b13e-437a-b851-98a498360792.png">
+   <a href="https://user-images.githubusercontent.com/54394881/153757969-07301e4b-b13e-437a-b851-98a498360792.png"></a>
+</p>
