@@ -10,7 +10,7 @@ Authors: hhhxiao and her/his friends.
 # Redstone timings doc:
 - [Redstone timing](https://docs.google.com/document/d/1vUvBWUIS_2iL5SK3T3lhHBZZlrWIxHNRyAt1Cf92LA8/edit?usp=drivesdk)
 
-Here is a statistical document on the pulse and delay times of the redstone components
+Here is a statistical document on the pulse and delay times of the redstone components (based on observation)
 Authors: Jess-`#6738 (Discord)
 
 # Vanilla Hopper timings and lag:
