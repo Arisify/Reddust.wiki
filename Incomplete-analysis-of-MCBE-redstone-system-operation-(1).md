@@ -1,9 +1,7 @@
 # Opening:
-Bedrock Redstone has been here for over five years. Along with the trait of its story, it also come many excellent players and excellent works. With the efforts of many players, a very perfect theoretical system module based on practice and experience has also been produced. But unfortunately, the source-level analysis of pure theory is still almost blank. In this column (series), I (hhhxiao) try to fill in the gaps, get the job done as much as possible, and leave the hole at any time.
+Bedrock Redstone has been around for more than five years. Along with the story's characteristic, it also has many amazing players and works. A highly flawless theoretical system module based on practice and experience has also been established thanks to the efforts of many players. However, the source-level examination of pure theory remains nearly blank. In this column (series), I (hhhxiao) attempt to fill in the gaps, get as much done as possible, and leave the hole open at any time.
 
-> One thing to say, I don’t even know how to do 33, so this column can almost be said to be from the hands of cloud players, please watch carefully. (wut)
-
-
+> One thing to note is that I don't even know how to do, so this column could virtually be said to be from the hands of cloud players, so please keep an eye on it. (wut)
 
 # Targeting:
 - Understand the basic functions of the most basic Redstone logic
@@ -40,7 +38,7 @@ Here, we must first give a concept called signal source, which, to put it bluntl
    <img src="https://user-images.githubusercontent.com/54394881/153756154-190ff61d-7de7-45d6-861e-7840be005583.png"> </img>
 </p>
 
-- The redstone blocks and torches power the comparator, so it has two signal sources, the torch on the right and the redstone wire.
+- The comparator is powered by redstone blocks and torches, so it has two signal sources, the torch on the right and the relic on the left.
 
 - The energy supplied to the repeater is the comparator, so its source is the middle comparator.
 
@@ -52,15 +50,18 @@ Notice
 - The producer itself can provide redstone power, so it has no signal source.
 
 ## Distance
-Each element in the game maintains all of its own sources and distances from that source. When the redstone original is added or deleted, the original will re-search the entire circuit to find its own signal source, and in the process calculate the distance between itself and the signal source. In the simplest case, this distance is the Manhattan distance minus 1, of course, It will also be adjusted with the various connection details of the original redstone. These are not the main points, so I will describe them too much (and I have not read them carefully). For example, if we knock out the redstone block in the lower right corner, then the repeater has only one signal source - the torch.
+Each element in the game keeps track of its own sources and distances from them. When a redstone original is added or removed, the original will re-search the complete circuit for its own signal source, calculating the distance between itself and the signal source in the process. This distance will be adjusted with the various connection characteristics of the original redstone in the simplest scenario, which is Manhattan distance minus 1. Because these aren't the key points, I won't go into detail about them (and I have not read them carefully). For instance, if we remove the redstone block in the lower right corner, the repeater will only have one signal source - the torch.
+
 # Redstone Signal Strength Calculation
 The algorithm is actually very simple:
-First, calculate the signal strength provided by each signal source for itself. To `int power_strength = source::strength() - distance(a, b)` put bluntly, it is to **subtract the distance between the signal source and itself from the signal strength of the signal source**. Then select the strongest signal from the signal strength provided by all signal sources as your own signal (of course, if this signal is negative, it will take 0). Let's see a simple example:
+First, calculate the signal strength provided by each signal source for itself. To
+<br>`int power_strength = source::strength() - distance(a, b)` <br>
+put bluntly, it is to **subtract the distance between the signal source and itself from the signal strength of the signal source**. Then select the strongest signal from the signal strength provided by all signal sources as your own signal (of course, if this signal is negative, it will take 0). Let's see a simple example:
 <p align="center">
    <img src="https://user-images.githubusercontent.com/54394881/153756431-105a09fc-70af-4056-9715-a55e23b8c46f.png"> </img>
 </p>
 
-The redstone line above the green block has two signal sources. The distance between it and the redstone block on the upper left is 3, so the signal strength provided by the redstone block is 12, and the distance from the redstone block on the lower left is 12. 1. The signal strength provided is 15 - 1 = 14. The final signal strength of the redstone line is max(12,14) = 14.
+The redstone line above the green block has two signal sources. The distance between it and the redstone block on the upper left is 3, so the signal strength provided by the redstone block is 12, and the distance from the redstone block on the lower left is 12. 1. The signal strength provided is 15 - 1 = 14. The final signal strength of the redstone line is `max(12,14) = 14`.
 > After the appetizers are completed, the slightly hardcore GT-level micro-sequence analysis is followed
 # Signal update process
 ## Redstone carving
