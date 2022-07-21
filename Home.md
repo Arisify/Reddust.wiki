@@ -5,12 +5,12 @@ Welcome to the Reddust wiki!
 - [Incomplete analysis of MCBE redstone system operation (3)](https://github.com/NTT1906/Reddust/wiki/Incomplete-analysis-of-MCBE-redstone-system-operation-(3))
 - [Incomplete analysis of MCBE redstone system operation (4) - Piston](https://github.com/NTT1906/Reddust/wiki/Incomplete-analysis-of-MCBE-redstone-system-operation-(4)---Piston)
 
-This is an edited translation of an in-depth analysis report on redstone in MBCE, on how redstone works, its structure, and logic in Bedrock.
+This is an edited translation of an in-depth analysis report on redstone in MBCE, on how redstone works, its structure, and logic in Bedrock.<br>
 Authors: hhhxiao and her/his friends.
 # Redstone timings doc:
 - [Redstone timing](https://docs.google.com/document/d/1vUvBWUIS_2iL5SK3T3lhHBZZlrWIxHNRyAt1Cf92LA8/edit?usp=drivesdk)
 
-Here is a statistical document on the pulse and delay times of the redstone components (based on observation)
+Here is a statistical document on the pulse and delay times of the redstone components (based on observation)<br>
 Authors: Jess-`#6738 (Discord)
 
 # Vanilla Hopper timings and lag:
