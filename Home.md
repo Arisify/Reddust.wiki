@@ -8,6 +8,8 @@ Welcome to the Reddust wiki!
 
 - [A Brief into Bedrock Redstone Systemm](https://www.bilibili.com/read/cv23851750) [RAW]
 
+- [How the world works - An Incomplete analysis of Bedrock's Update mechanism](https://www.bilibili.com/read/cv6013612) [RAW]
+ 
 This is an edited translation of an in-depth analysis report on redstone in MBCE, on how redstone works, its structure, and logic in Bedrock.<br>
 Authors: hhhxiao and her/his friends.
 # Redstone timings doc:
