@@ -5,6 +5,9 @@ Welcome to the Reddust wiki!
 - [Incomplete analysis of MCBE redstone system operation (3)](https://github.com/NTT1906/Reddust/wiki/Incomplete-analysis-of-MCBE-redstone-system-operation-(3))
 - [Incomplete analysis of MCBE redstone system operation (4) - Piston](https://github.com/NTT1906/Reddust/wiki/Incomplete-analysis-of-MCBE-redstone-system-operation-(4)---Piston)
 
+
+- [A Brief into Bedrock Redstone Systemm](https://www.bilibili.com/read/cv23851750) [RAW]
+
 This is an edited translation of an in-depth analysis report on redstone in MBCE, on how redstone works, its structure, and logic in Bedrock.<br>
 Authors: hhhxiao and her/his friends.
 # Redstone timings doc:
